@@ -9,8 +9,7 @@ Welcome to the Map Design Tips wiki content!
 ### SLZ/UltEvent Specific
 [Marrow SDK Wiki](https://github.com/StressLevelZero/MarrowSDK/wiki)
 
-[Kybernetik Ult Event Documetation]
-(https://kybernetik.com.au/ultevents/#:~:text=UltEvents%20is%20a%20Unity%20plugin,event%20callbacks%20via%20the%20Inspector.) 
+[Kybernetik Ult Event Docs](https://kybernetik.com.au/ultevents/#:~:text=UltEvents%20is%20a%20Unity%20plugin,event%20callbacks%20via%20the%20Inspector.)
 
 ### General Unity Knowledge
 [Brackeys](https://www.youtube.com/@Brackeys)
