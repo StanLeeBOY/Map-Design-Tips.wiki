@@ -6,3 +6,13 @@ To prevent this:
 * Disable Progrids snap - This is this main factor that makes everything look fake, turning off grid snap will NOT kill you, trust me.
 * Rotate randomly - Throw around the rotation tool after placing a prop.
 * Change the type of prop - For example in a barrel stack just make a couple A or a few B, just go crazy with it.
+
+## Enemy placement
+
+This is a difficult one to improve, I'd make a LOT of test maps on this if you were to get really good at this. I do have a few notes though!
+
+### Enemy Behaviours
+
+In Bonelab all enemies behave differently depending on their placement in the level. This is done using the Spawn AI settings option with a manipulated nav mesh.
+![image](https://github.com/user-attachments/assets/25be71c7-7b60-47d1-92de-1ba6c62cc706)
+As you can see in my settings for a nullbody I have an Override Config called: "NullBody_5mVision_1". This is because the Nullbody is meant to see the player before they both can reach eachother, giving the Nullbody in this situation a fighting chance. My config files are in the path `Assets\SLZ\Data`
