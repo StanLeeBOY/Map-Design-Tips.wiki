@@ -14,5 +14,7 @@ This is a difficult one to improve, I'd make a LOT of test maps on this if you w
 ### Enemy Behaviours
 
 In Bonelab all enemies behave differently depending on their placement in the level. This is done using the Spawn AI settings option with a manipulated nav mesh.
+
 ![image](https://github.com/user-attachments/assets/25be71c7-7b60-47d1-92de-1ba6c62cc706)
+
 As you can see in my settings for a nullbody I have an Override Config called: "NullBody_5mVision_1". This is because the Nullbody is meant to see the player before they both can reach eachother, giving the Nullbody in this situation a fighting chance. My config files are in the path `Assets\SLZ\Data`
