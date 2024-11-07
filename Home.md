@@ -7,4 +7,4 @@ To get started I should mention a couple of resources and things I've used and m
 [Trello (Planning Website)](https://trello.com)
 
 ## SLZ Specific
-[Marrow SDK Wiki(https://github.com/StressLevelZero/MarrowSDK/wiki)]
+[Marrow SDK Wiki](https://github.com/StressLevelZero/MarrowSDK/wiki)
