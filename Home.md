@@ -1,6 +1,6 @@
 Welcome to the Map Design Tips wiki content!
 
-## Table of Contents
+# Table of Contents
 
 [Ambient CG (Texture Resources)](https://ambientcg.com)
 
