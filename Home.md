@@ -17,3 +17,8 @@ Welcome to the Map Design Tips wiki content!
 [Brackeys](https://www.youtube.com/@Brackeys)
 
 [Unity Scripting Documentation](https://docs.unity3d.com/ScriptReference/)
+
+### Bakery Resources
+MonoSH Shader Without Artefacts (Will be added soon)
+
+[Xatlas (Lightmap Packer)](https://github.com/z3y/XatlasLightmap)
