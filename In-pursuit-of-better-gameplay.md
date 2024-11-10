@@ -52,3 +52,5 @@ To pull off Non-linear level design you can do research and development of what 
 ![Launchers](https://github.com/user-attachments/assets/95d2a725-5146-43b1-8151-afb9600b49d7)
 
 ![LargeLauncher](https://github.com/user-attachments/assets/0cb3767c-e7a2-49bf-854c-3cfd7d4688ea)
+
+This scene is one of the more simple examples of a Game Design Garden. This was made when I was grasping Void-Logic for the first time ever. If I were to recreate this I'd maybe make a level more resembling of an actual campaign level, not a simple test map. I'd do this by adding actual gameplay elements used in my levels. Such as: Slow-Mo Triggers, Enemy Spawns and Avatar Changing.
