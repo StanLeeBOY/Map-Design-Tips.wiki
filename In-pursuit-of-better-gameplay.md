@@ -26,3 +26,19 @@ In most games there are subtle hints on how to solve a puzzle or where to go. Th
 ## Example of Light Marking
 
 ![image](https://github.com/user-attachments/assets/1c6bc6bd-48df-4b31-9fd7-423999873838)
+
+# Linear and Non-Linear Level Design
+
+## Linear
+
+Linear level design is a rather simple art. It's composed of making a simple path and point for the player. This method of map design can be very easy to make and good in some circumstances. These circumstances differ from moment to moment. If you're introducing the player to climbing or a similar feature that's used often you have to add choke points where the player is forced to follow a linear path to learn this feature.
+
+### Choke Points
+
+Choke points are just isolated areas to learn a new feature. Giving a little bit of a break to the player and allowing you to make more complex levels later. Although this might feel like dumbing down your game/mod it really is a balancing act of allowing the player to figure out a new feature themselves and directly teaching the player. This is all a way of building Mystery.
+
+## Non-Linear
+
+
+
+
