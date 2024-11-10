@@ -6,4 +6,5 @@ By using bakery you can make your baked lighting look a lot better than with Def
 
 ![image](https://github.com/user-attachments/assets/40ec9d2e-b771-4181-bd29-003bad4cde83)
 Factors:
+
 **Resolution**
