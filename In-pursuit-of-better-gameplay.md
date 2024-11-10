@@ -39,6 +39,16 @@ Choke points are just isolated areas to learn a new feature. Giving a little bit
 
 ## Non-Linear
 
+Linear and Non-Linear level design go together like bread and butter, in some areas like learning opportunities it's better to use linear level design, whereas in genuinely fun gameplay you need to go all in with Non-Linear Level design.
 
+Non linear level design is making a level with multiple choices and different paths, letting the player discover how to use their newly found skills or items. This is what makes game speedrunning fruitful and fun, if everything was linear there wouldn't be any new path or time skip.
 
+To pull off Non-linear level design you can do research and development of what will be good with your project. The way I did this is by having what I like to call "Game Design Gardens" These are scene that you play around in to perfect one specific feature. Make sure it is limited to 1 to 3 simple features or 1 complex feature.
 
+### Example of one of my Game Design Gardens on Void-Logic
+
+![Doors](https://github.com/user-attachments/assets/23e1ede2-16eb-4ea7-b94c-247093bb9c31)
+
+![Launchers](https://github.com/user-attachments/assets/95d2a725-5146-43b1-8151-afb9600b49d7)
+
+![LargeLauncher](https://github.com/user-attachments/assets/0cb3767c-e7a2-49bf-854c-3cfd7d4688ea)
