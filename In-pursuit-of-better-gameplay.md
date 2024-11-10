@@ -18,3 +18,7 @@ In Bonelab all enemies behave differently depending on their placement in the le
 ![image](https://github.com/user-attachments/assets/25be71c7-7b60-47d1-92de-1ba6c62cc706)
 
 As you can see in my settings for a nullbody I have an Override Config called: "NullBody_5mVision_1". This is because the Nullbody is meant to see the player before they both can reach eachother, giving the Nullbody in this situation a fighting chance. My config files are in the path `Assets\SLZ\Data`
+
+# Direction / Hints
+
+In most games there are subtle hints on how to solve a puzzle or where to go. This can be done a dozen different ways. The most common is by using **Decals**, such as the infamous yellow paint. Although you don't _**need**_ decals. You could use your geometry to direct the player. This is what Blade and sorcery does. This method is done by making Hallways smaller in a direction the player doesn't want to go or making less indents/markings in a hallway that the player isn't meant to be in. It is also useful to know about **Light Marking**
