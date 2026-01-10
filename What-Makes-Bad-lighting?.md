@@ -4,4 +4,5 @@ Bad lighting is defined roughly into 3 categories, **Visually Uninteresting ligh
 
 ## Visually Uninteresting Lighting
 
+<img width="826" height="598" alt="image" src="https://github.com/user-attachments/assets/e2305c7f-c429-4c79-9dba-ab01ee5964e5" />
 
