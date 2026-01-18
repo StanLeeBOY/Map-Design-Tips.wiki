@@ -35,6 +35,7 @@ It is also useful to know about **Light Marking**. Light marking is the method o
 # Linear and Non-Linear Level Design
 
 ## Linear
+<img width="975" height="413" alt="image" src="https://github.com/user-attachments/assets/862e9556-7547-4911-b388-50815bb195e5" />
 
 Linear level design is a rather simple art. It's composed of making a simple path and point for the player. This method of map design can be very easy to make and good in some circumstances. These circumstances differ from moment to moment. If you're introducing the player to climbing or a similar feature that's used often you have to add choke points where the player is forced to follow a linear path to learn this feature.
 
