@@ -26,6 +26,7 @@ In most games there are subtle hints on how to solve a puzzle or where to go. Th
 
 
 Although you don't _**need**_ decals. You could use your geometry to direct the player. This is what Blade and sorcery does. This method is done by making Hallways smaller in a direction the player doesn't want to go or making less indents/markings in a hallway that the player isn't meant to be in.
+<img width="790" height="808" alt="image" src="https://github.com/user-attachments/assets/ba41d754-b3b0-4cbd-8dc1-46fb1307899d" />
 
 It is also useful to know about **Light Marking**. Light marking is the method of placing torches or light beams in an end goal. This can also be done by pointing a light to or on an object that might be useful in giving direction.
 
