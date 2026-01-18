@@ -29,6 +29,7 @@ Although you don't _**need**_ decals. You could use your geometry to direct the 
 <img width="790" height="808" alt="image" src="https://github.com/user-attachments/assets/ba41d754-b3b0-4cbd-8dc1-46fb1307899d" />
 
 It is also useful to know about **Light Marking**. Light marking is the method of placing torches or light beams in an end goal. This can also be done by pointing a light to or on an object that might be useful in giving direction.
+<img width="521" height="750" alt="image" src="https://github.com/user-attachments/assets/8d924c01-d2a7-4538-87b6-fd80d25d7a98" />
 
 
 # Linear and Non-Linear Level Design
