@@ -43,6 +43,8 @@ Linear level design is a rather simple art. It's composed of making a simple pat
 Choke points are just isolated areas to learn a new feature. Giving a little bit of a break to the player and allowing you to make more complex levels later. Although this might feel like dumbing down your game/mod it really is a balancing act of allowing the player to figure out a new feature themselves and directly teaching the player. This is all a way of building Mystery.
 
 ## Non-Linear
+<img width="864" height="929" alt="image" src="https://github.com/user-attachments/assets/1dc629e1-8185-447c-ac00-7b1b52f8373d" />
+
 
 Linear and Non-Linear level design go together like bread and butter, in some areas like learning opportunities it's better to use linear level design, whereas in genuinely fun gameplay you need to go all in with Non-Linear Level design.
 
