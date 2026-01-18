@@ -22,7 +22,8 @@ As you can see in my settings for a nullbody I have an Override Config called: "
 # Direction / Hints
 
 In most games there are subtle hints on how to solve a puzzle or where to go. This can be done a dozen different ways. The most common is by using **Decals**, such as the infamous yellow paint.
-<img width="1029" height="820" alt="image" src="https://github.com/user-attachments/assets/5608c141-4180-4f0e-92b5-82352791f9bf" /> 
+<img width="557" height="497" alt="image" src="https://github.com/user-attachments/assets/6e601937-e02b-4e8b-a7b9-3a1aa87c9158" />
+
 
 Although you don't _**need**_ decals. You could use your geometry to direct the player. This is what Blade and sorcery does. This method is done by making Hallways smaller in a direction the player doesn't want to go or making less indents/markings in a hallway that the player isn't meant to be in.
 
